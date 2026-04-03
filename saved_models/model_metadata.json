@@ -1,0 +1,69 @@
+{
+  "confounders": [
+    "age",
+    "gender",
+    "first_map",
+    "first_lactate",
+    "first_creatinine"
+  ],
+  "treatment_col": "treatment",
+  "outcome_col": "outcome",
+  "treatment_name": "Early Vasopressor",
+  "control_name": "No Early Vasopressor",
+  "outcome_name": "Hospital Mortality",
+  "ate_results": {
+    "IPW": 0.0372,
+    "PS Matching": 0.0421,
+    "Linear Regression": 0.0403
+  },
+  "hte_results": {
+    "ate": 0.0408,
+    "ci_lower": -0.0912,
+    "ci_upper": 0.1727,
+    "feature_importance": {
+      "first_creatinine": 0.5392421847651695,
+      "first_lactate": 0.23520979501955225,
+      "first_map": 0.15456443320067872,
+      "age": 0.06182338453273858,
+      "gender": 0.009160202481860981
+    }
+  },
+  "confounder_stats": {
+    "age": {
+      "min": 18.0,
+      "max": 91.0,
+      "mean": 63.75554311025125,
+      "median": 65.0,
+      "std": 16.30663065634809
+    },
+    "gender": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.5931318891123387,
+      "median": 1.0,
+      "std": 0.4912561395711236
+    },
+    "first_map": {
+      "min": 20.0,
+      "max": 197.0,
+      "mean": 80.19718453274953,
+      "median": 80.0,
+      "std": 21.35778063758695
+    },
+    "first_lactate": {
+      "min": 0.2,
+      "max": 49.0,
+      "mean": 2.4358343303719168,
+      "median": 1.8,
+      "std": 2.2837762840569447
+    },
+    "first_creatinine": {
+      "min": 0.1,
+      "max": 30.0,
+      "mean": 1.4847934220909806,
+      "median": 1.0,
+      "std": 1.751817171696367
+    }
+  },
+  "n_patients": 39283
+}

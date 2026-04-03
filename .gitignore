@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Data files
+*.csv
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
